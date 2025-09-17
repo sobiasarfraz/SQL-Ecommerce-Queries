@@ -46,8 +46,8 @@ This project is intended to demonstrate SQL skills using realistic ecommerce sce
 
 ## Project Info
 
-- **Created By**: [Sobia Sarfraz]
-- **Date Created**: [09-17-2025]
+- **Created By**: Sobia Sarfraz
+- **Date Created**: 09-17-2025
 
 ## License
 This project is open-source and available under the MIT License
